@@ -2336,6 +2336,22 @@
       },
       "topReferrers": [],
       "topPaths": []
+    },
+    {
+      "date": "2027-01-02",
+      "capturedAt": "2027-01-02T13:44:24.350Z",
+      "views": {
+        "count": 0,
+        "uniques": 0,
+        "views": []
+      },
+      "clones": {
+        "count": 0,
+        "uniques": 0,
+        "clones": []
+      },
+      "topReferrers": [],
+      "topPaths": []
     }
   ]
 }
